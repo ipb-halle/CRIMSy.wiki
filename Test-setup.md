@@ -15,7 +15,7 @@ OR
 * logout and login again to apply the new group assignment
 
 ## Java (JDK 8 and Maven)
-* Because Debian only ships OpenJDK 11, so we suggest to install version 8 from AdoptOpenJDK.
+* Debian only ships OpenJDK 11, so we suggest to install version 8 from AdoptOpenJDK.
 * Setup and trust the AdoptOpenJDK package repository as explained [here](https://adoptopenjdk.net/installation.html?variant=openjdk8&jvmVariant=hotspot#linux-pkg).
 * `apt-get install adoptopenjdk-8-hotspot maven`
 
