@@ -31,10 +31,14 @@ OR
 
 # CRIMSy Setup
 * clone the CRIMSy project: `git clone https://github.com/ipb-halle/CRIMSy.git`
-* build and roll out: `./CRIMSy/util/bin/testSetup.sh ~/hostlist setup`
+* build and roll out:
+  * current master branch: `./CRIMSy/util/bin/testSetup.sh ~/hostlist setup`
+  * current dev branch (LBAC-60-CloudLIMS): `./CRIMSy/util/bin/testSetup.sh -s -H ~/hostlist`
 * Browse to https://localhost and accept the snakeoil SSL certificate
 
 # Uninstall CRIMSy
 * Note: This stops and prunes ALL Docker containers and deletes the database and the stored documents.
 * if necessary, clone the CRIMSy project: `git clone https://github.com/ipb-halle/CRIMSy.git`
-* uninstall: `./CRIMSy/util/bin/testSetup.sh ~/hostlist teardown`
+* uninstall:
+  * current master branch: `./CRIMSy/util/bin/testSetup.sh ~/hostlist teardown`
+  * current dev branch (LBAC-60-CloudLIMS): `./CRIMSy/util/bin/testSetup.sh -t -H ~/hostlist`
