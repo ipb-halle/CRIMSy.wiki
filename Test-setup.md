@@ -15,7 +15,7 @@ OR
 * logout and login again to apply the new group assignment
 
 ## Java (JDK 8 and Maven)
-* Debian only ships OpenJDK 11, so we suggest to install version 8 from AdoptOpenJDK.
+* Debian only ships OpenJDK 11 or 17, so we suggest to install version 8 from AdoptOpenJDK.
 * Setup and trust the AdoptOpenJDK package repository as explained [here](https://adoptopenjdk.net/installation.html?variant=openjdk8&jvmVariant=hotspot#linux-pkg).
 * `apt-get install adoptopenjdk-8-hotspot maven`
 
@@ -31,14 +31,10 @@ OR
 
 # CRIMSy Setup
 * clone the CRIMSy project: `git clone https://github.com/ipb-halle/CRIMSy.git`
-* build and roll out:
-  * current master branch: `./CRIMSy/util/bin/testSetup.sh ~/hostlist setup`
-  * current dev branch (LBAC-60-CloudLIMS): `./CRIMSy/util/bin/testSetup.sh -s -H ~/hostlist`
+* build and roll out: `./CRIMSy/util/bin/testSetup.sh -s -H ~/hostlist`
 * Browse to https://localhost and accept the snakeoil SSL certificate
 
 # Uninstall CRIMSy
-* Note: This stops and prunes ALL Docker containers and deletes the database and the stored documents.
+* Note: This stops and prunes all CRIMSy-related Docker containers and deletes the database and the stored documents.
 * if necessary, clone the CRIMSy project: `git clone https://github.com/ipb-halle/CRIMSy.git`
-* uninstall:
-  * current master branch: `./CRIMSy/util/bin/testSetup.sh ~/hostlist teardown`
-  * current dev branch (LBAC-60-CloudLIMS): `./CRIMSy/util/bin/testSetup.sh -t -H ~/hostlist`
+* uninstall: `./CRIMSy/util/bin/testSetup.sh -t -H ~/hostlist`
